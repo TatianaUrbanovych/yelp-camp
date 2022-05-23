@@ -10,7 +10,7 @@
                         </div>
                         <% }) %>
                 </div>
-                <% if(campground.images.length> 1) {%>
+                <% if(campground.images.length > 1) {%>
                     <button class="carousel-control-prev" type="button" data-bs-target="#campgroundCarousel"
                         data-bs-slide="prev">
                         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
@@ -22,6 +22,10 @@
                         <span class="visually-hidden">Next</span>
                     </button>
                     <% } %>
+                <% if(campground.images.length == 0) {%>
+                        <img class="img-fluid" alt=""
+                            src="https://res.cloudinary.com/djbpt4sgk/image/upload/v1653302466/YelpCamp/default_zee7gr.jpg">
+                            <% } %>
             </div>
             <div class="card mb-3" id="card">
                 <div class="card-body">
@@ -56,9 +60,9 @@
         <div class="col-6">
             <div id='map'></div>
             <% if (currentUser) { %>
-                <h2>Leave A Review</h2>
+                <h2 class="mt-1">Leave a review</h2>
                 <form action="/campgrounds/<%= campground._id %>/reviews" method="POST" validated-form novalidate>
-                    <div class="mb-3">
+                    <div class="mb-1">
                         <fieldset class="starability-grow">
                             <input type="radio" id="no-rate" class="input-no-rate" name="review[rating]" value="0"
                                 checked aria-label="No rating." />
@@ -80,7 +84,7 @@
                             <span class="starability-focus-ring"></span>
                         </fieldset>
                     </div>
-                    <div class="mb-3">
+                    <div class="mb-2">
                         <label class="form-label" for="body">Review</label>
                         <textarea class="form-control" name="review[body]" id="body" cols="30" rows="3"></textarea>
                     </div>

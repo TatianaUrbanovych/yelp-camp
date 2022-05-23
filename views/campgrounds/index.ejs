@@ -1,5 +1,5 @@
 <% layout('layouts/boilerplate') %>
-    <div id="map"></div>
+    <div id="map" class="mb-2"></div>
     <% for (let campground of campgrounds) {%>
         <div class="card mb-3" id="card">
             <div class="row">
@@ -8,7 +8,7 @@
                         <img class="img-fluid" alt="" src="<%=campground.images[0].url%>">
                         <% }else {%>
                             <img class="img-fluid" alt=""
-                                src="https://res.cloudinary.com/douqbebwk/image/upload/v1600103881/YelpCamp/lz8jjv2gyynjil7lswf4.png">
+                                src="https://res.cloudinary.com/djbpt4sgk/image/upload/v1653302466/YelpCamp/default_zee7gr.jpg">
                             <% } %>
                 </div>
                 <div class="col-md-8">
