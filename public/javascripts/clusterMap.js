@@ -2,8 +2,8 @@ mapboxgl.accessToken = mapToken;
 let map = new mapboxgl.Map({
     container: 'map',
     style: 'mapbox://styles/mapbox/light-v10',
-    center: [-103.5917, 40.6699],
-    zoom: 3
+    center: [32.272503, 48.787020],
+    zoom: 4
 });
 
 map.addControl(new mapboxgl.NavigationControl(), 'bottom-left');
@@ -120,8 +120,8 @@ function mode() {
     let map = new mapboxgl.Map({
         container: 'map',
         style: `mapbox://styles/mapbox/${color}-v10`,
-        center: [-103.5917, 40.6699],
-        zoom: 3
+        center: [32.272503, 48.787020],
+        zoom: 4
     });
 
     map.addControl(new mapboxgl.NavigationControl(), 'bottom-left');
